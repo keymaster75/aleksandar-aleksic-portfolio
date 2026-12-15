@@ -184,3 +184,12 @@
 }
 
 .workshop-wizard{display:block;width:100%;max-width:280px;height:auto;margin-top:20px;border-radius:10px}
+
+.back-to-top{
+ position:fixed;z-index:5;
+ inset-inline-end:calc(16px + env(safe-area-inset-right, 0px));
+ inset-block-end:calc(16px + env(safe-area-inset-bottom, 0px));
+ min-height:44px;padding:8px 15px;border:1px solid #fff;border-radius:24px;
+ background:var(--ink);color:#fff;font-size:13px;font-weight:650;cursor:pointer;
+}
+.back-to-top:hover{background:var(--blue)}

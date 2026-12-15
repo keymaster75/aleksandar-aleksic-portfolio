@@ -20,3 +20,23 @@ if (bar) {
   }));
 }
 document.getElementById("year").textContent = String(new Date().getFullYear());
+
+const backToTop = document.querySelector(".back-to-top");
+const topLink = document.querySelector(".header .brand");
+if (backToTop && topLink) {
+  const updateBackToTop = () => {
+    const nearTop = window.scrollY <= window.innerHeight;
+    if (nearTop && document.activeElement === backToTop) {
+      topLink.focus({ preventScroll: true });
+    }
+    backToTop.hidden = nearTop;
+  };
+  backToTop.addEventListener("click", () => {
+    topLink.focus({ preventScroll: true });
+    window.scrollTo({ top: 0 });
+  });
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  window.addEventListener("resize", updateBackToTop);
+  window.addEventListener("pageshow", updateBackToTop);
+  updateBackToTop();
+}
