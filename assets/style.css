@@ -182,3 +182,5 @@
  .suite-card h4{font-size:17px}
  .suite-outcome{margin-top:17px;padding-top:15px}
 }
+
+.workshop-wizard{display:block;width:100%;max-width:280px;height:auto;margin-top:20px;border-radius:10px}
